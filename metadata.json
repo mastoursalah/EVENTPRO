@@ -1,0 +1,6 @@
+{
+  "name": "EVENT PRO — Agence Événementielle Casablanca",
+  "description": "Agence événementielle de luxe à Casablanca, Maroc. Organisation de mariages, fiançailles, anniversaires, séminaires et galas sur mesure avec réservation en ligne.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
